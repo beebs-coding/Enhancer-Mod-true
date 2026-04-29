@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.enhancer.mod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "EnchantmentMixin",
+    "AnvilScreenHandlerMixin",
+    "PlayerDeathMixin",
+    "PlayerRespawnMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
